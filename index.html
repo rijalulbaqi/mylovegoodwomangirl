@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#fff3f7" />
+  <meta name="description" content="Kejutan ulang tahun kecil yang dibuat sepenuh hati untuk MyLoveGoodWomanGirl🤍." />
+  <title>Dunia Kecil Khusus MyLoveGoodWomanGirl🤍 — Selamat Ulang Tahun</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true"></div>
+  <div class="floating-layer" id="floatingLayer" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Dunia kecil kita">
+      <span class="brand-mark">♡</span>
+      <span>DUNIA KECIL KITA</span>
+    </a>
+    <div class="top-actions">
+      <div class="progress-wrap" aria-label="Progress perjalanan">
+        <span id="progressLabel">01 / 09</span>
+        <div class="progress-track"><span id="progressBar"></span></div>
+      </div>
+      <button class="music-button" id="musicButton" type="button" aria-label="Aktifkan musik" title="Nyalakan atau matikan musik">
+        <span class="music-icon">♫</span><span class="music-label">MUSIK SIAP</span>
+      </button>
+      <button class="sound-button" id="soundButton" type="button" aria-label="Matikan efek suara" title="Nyalakan atau matikan efek suara">
+        <span class="sound-icon">✧</span><span class="sound-label">EFEK NYALA</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="experience" id="experience">
+    <!-- 01: Opening -->
+    <section class="scene active" data-scene="0" aria-labelledby="openingTitle">
+      <div class="scene-inner opening-layout">
+        <div class="eyebrow"><span class="eyebrow-line"></span> 17 DESEMBER 2026 <span class="eyebrow-line"></span></div>
+        <p class="tiny-note">Ada kejutan kecil yang aku siapin khusus buat kamu</p>
+        <div class="envelope-wrap">
+          <div class="envelope-glow"></div>
+          <div class="envelope" id="envelope" aria-hidden="true">
+            <div class="envelope-back"></div>
+            <div class="envelope-letter"><span>Untuk MyLoveGoodWomanGirl🤍</span><b>♡</b></div>
+            <div class="envelope-front"></div>
+            <div class="envelope-flap"></div>
+            <div class="wax-seal">♡</div>
+          </div>
+        </div>
+        <h1 id="openingTitle" class="display-title">Sebuah Dunia Kecil<br><em>Khusus Buatmu.</em></h1>
+        <p class="scene-copy">Hai, MyLoveGoodWomanGirl🤍! Ada dunia kecil yang aku siapin khusus buat kamu,<br class="desktop-only"> penuh kejutan, kenangan, dan hal-hal manis.</p>
+        <button class="primary-button" id="openLetterBtn" data-next>Buka suratku <span>↗</span></button>
+        <p class="signature">dengan penuh cintaa, <strong>YourLoveGoodManBoy</strong></p>
+      </div>
+      <span class="corner-flower flower-one" aria-hidden="true">✿</span>
+      <span class="corner-flower flower-two" aria-hidden="true">✿</span>
+    </section>
+
+    <!-- 02: Balloons -->
+    <section class="scene" data-scene="1" aria-labelledby="balloonTitle" hidden>
+      <div class="scene-inner">
+        <div class="eyebrow">HARI SPESIAL KITA</div>
+        <h2 id="balloonTitle" class="section-title">Pecahkan <em>balonnya!</em></h2>
+        <p class="scene-copy">Yuk, mulai hari spesial ini dengan sedikit kebahagiaan.<br>Sentuh semua balonnya dan temukan pesan kecil di dalamnya.</p>
+        <div class="balloon-field" id="balloonField">
+          <button class="balloon balloon-pink" type="button" aria-label="Pecahkan balon 1"><span>♡</span><i></i></button>
+          <button class="balloon balloon-cream" type="button" aria-label="Pecahkan balon 2"><span>✦</span><i></i></button>
+          <button class="balloon balloon-rose" type="button" aria-label="Pecahkan balon 3"><span>♡</span><i></i></button>
+          <button class="balloon balloon-lilac" type="button" aria-label="Pecahkan balon 4"><span>✧</span><i></i></button>
+          <button class="balloon balloon-pink balloon-small" type="button" aria-label="Pecahkan balon 5"><span>♡</span><i></i></button>
+        </div>
+        <p class="balloon-count" id="balloonCount">0 dari 5 balon sudah pecah</p>
+        <div class="reveal-message" id="birthdayReveal" aria-live="polite">
+          <span class="mini-sparkle">✦ ✧ ✦</span>
+          <h3>SELAMAT ULANG TAHUN, MyLoveGoodWomanGirl🤍!</h3>
+          <p>Semoga hari ini dipenuhi banyak alasan buat kamu tersenyum.</p>
+        </div>
+        <button class="primary-button next-hidden" id="balloonNext" data-next>Lanjut ke kejutan berikutnya <span>↗</span></button>
+      </div>
+    </section>
+
+    <!-- 03: Cake -->
+    <section class="scene" data-scene="2" aria-labelledby="wishTitle" hidden>
+      <div class="scene-inner">
+        <div class="eyebrow">SAATNYA BERHARAP</div>
+        <h2 id="wishTitle" class="section-title">Kue kecil <em>buat kamu.</em></h2>
+        <p class="scene-copy">Ambil satu momen kecil buat dirimu sendiri.<br>Ucapkan harapanmu, lalu biarkan hal baik menghampirimu.</p>
+        <div class="cake-stage">
+          <div class="cake-sparkles" aria-hidden="true">✦　·　✧　·　✦</div>
+          <div class="cake" id="cake">
+            <div class="candles">
+              <span class="candle candle-one"><i class="flame"></i></span>
+              <span class="candle candle-two"><i class="flame"></i></span>
+              <span class="candle candle-three"><i class="flame"></i></span>
+            </div>
+            <div class="cake-top"><span>♡</span><span>✿</span><span>♡</span></div>
+            <div class="cake-layer layer-top"></div>
+            <div class="cake-layer layer-bottom"></div>
+            <div class="cake-plate"></div>
+          </div>
+          <div class="wish-glow" id="wishGlow"></div>
+        </div>
+        <p class="wish-caption" id="wishCaption">Titip satu harapanmu sama bintang-bintang, ya. ♡</p>
+        <button class="primary-button" id="wishButton" type="button">Buat satu harapan <span>✧</span></button>
+        <button class="text-button next-hidden" id="wishNext" data-next>Lanjut, yuk <span>↗</span></button>
+      </div>
+    </section>
+
+    <!-- 04: Gallery -->
+    <section class="scene" data-scene="3" aria-labelledby="galleryTitle" hidden>
+      <div class="scene-inner wide-inner">
+        <div class="eyebrow">POTONGAN KENANGAN KITA</div>
+        <h2 id="galleryTitle" class="section-title">Setiap foto punya <em>ceritanya.</em></h2>
+        <p class="scene-copy">Coba buka satu per satu kartu kecil ini, ya.<br>Ada beberapa momen manis yang rasanya sayang kalau dilupain.</p>
+        <div class="photo-grid" id="photoGrid">
+          <button class="photo-card tilt-a" type="button" aria-label="Lihat kenangan 1: Awal cerita kita" aria-expanded="false" data-photo-title="Awal cerita kita">
+            <span class="photo-front">
+              <span class="back-number">01</span>
+              <span class="card-heart" aria-hidden="true">♡</span>
+              <strong>Makan bersamaa</strong>
+              <small>Ini makan bersama pertama kita gasii.</small>
+              <span class="photo-hint">ketuk untuk lihat fotonya ↗</span>
+            </span>
+            <span class="photo-back">
+              <img src="assets/photos/photo-01.jpg" alt="Foto dummy kenangan 1: Awal cerita kita">
+              <span class="photo-view-label">ketuk untuk memperbesar ♡</span>
+            </span>
+          </button>
+          <button class="photo-card tilt-b" type="button" aria-label="Lihat kenangan 2: Senyum paling manis" aria-expanded="false" data-photo-title="Senyum paling manis">
+            <span class="photo-front">
+              <span class="back-number">02</span>
+              <span class="card-heart" aria-hidden="true">♡</span>
+              <strong>Secantik itu <3</strong>
+                <small>Itu dibelakang ada aku jugaaaa.</small>
+                <span class="photo-hint">ketuk untuk lihat fotonya ↗</span>
+              </span>
+              <span class="photo-back">
+                <img src="assets/photos/photo-02.jpg" alt="Foto dummy kenangan 2: Senyum paling manis">
+                <span class="photo-view-label">ketuk untuk memperbesar ♡</span>
+              </span>
+            </button>
+            <button class="photo-card tilt-c" type="button" aria-label="Lihat kenangan 3: Hari yang berkesan" aria-expanded="false" data-photo-title="Hari yang berkesan">
+              <span class="photo-front">
+                <span class="back-number">03</span>
+                <span class="card-heart" aria-hidden="true">♡</span>
+                <strong>Si paling effortt</strong>
+                <small>Totalitas bangett, semangat teruss</small>
+                <span class="photo-hint">ketuk untuk lihat fotonya ↗</span>
+              </span>
+              <span class="photo-back">
+                <img src="assets/photos/photo-03.jpg" alt="Foto dummy kenangan 3: Hari yang berkesan">
+                <span class="photo-view-label">ketuk untuk memperbesar ♡</span>
+              </span>
+            </button>
+            <button class="photo-card tilt-d" type="button" aria-label="Lihat kenangan 4: Momen-momen istimewa" aria-expanded="false" data-photo-title="Momen-momen istimewa">
+              <span class="photo-front">
+                <span class="back-number">04</span>
+                <span class="card-heart" aria-hidden="true">♡</span>
+                <strong>Manis banget yaa</strong>
+                <small>Rasanya ingin waktu berhenti sebentar buat liat manismu cintaa.</small>
+                <span class="photo-hint">ketuk untuk lihat fotonya ↗</span>
+              </span>
+              <span class="photo-back">
+                <img src="assets/photos/photo-04.jpg" alt="Foto dummy kenangan 4: Momen-momen istimewa">
+                <span class="photo-view-label">ketuk untuk memperbesar ♡</span>
+              </span>
+            </button>
+            <button class="photo-card tilt-b" type="button" aria-label="Lihat kenangan 5: Jadi diri kita sendiri" aria-expanded="false" data-photo-title="Jadi diri kita sendiri">
+              <span class="photo-front">
+                <span class="back-number">05</span>
+                <span class="card-heart" aria-hidden="true">♡</span>
+                <strong>Seneng bangett</strong>
+                <small>Senengg deh bisa keluar bareng sameannn</small>
+                <span class="photo-hint">ketuk untuk lihat fotonya ↗</span>
+              </span>
+              <span class="photo-back">
+                <img src="assets/photos/photo-05.jpg" alt="Foto dummy kenangan 5: Jadi diri kita sendiri">
+                <span class="photo-view-label">ketuk untuk memperbesar ♡</span>
+              </span>
+            </button>
+            <button class="photo-card tilt-c" type="button" aria-label="Lihat kenangan 6: Bab favoritku" aria-expanded="false" data-photo-title="Bab favoritku">
+              <span class="photo-front">
+                <span class="back-number">06</span>
+                <span class="card-heart" aria-hidden="true">♡</span>
+                <strong>Minta dijagainn yaa</strong>
+                <small>Yang jaga ip minta dijagain gaisss.</small>
+                <span class="photo-hint">ketuk untuk lihat fotonya ↗</span>
+              </span>
+              <span class="photo-back">
+                <img src="assets/photos/photo-06.jpg" alt="Foto dummy kenangan 6: Bab favoritku">
+                <span class="photo-view-label">ketuk untuk memperbesar ♡</span>
+              </span>
+            </button>
+            <button class="photo-card tilt-d" type="button" aria-label="Lihat kenangan 7: Petualangan kecil" aria-expanded="false" data-photo-title="Petualangan kecil">
+              <span class="photo-front">
+                <span class="back-number">07</span>
+                <span class="card-heart" aria-hidden="true">♡</span>
+                <strong>Manusiaa hebatt</strong>
+                <small>Sebangga ituu sama sameann cintaa.</small>
+                <span class="photo-hint">ketuk untuk lihat fotonya ↗</span>
+              </span>
+              <span class="photo-back">
+                <img src="assets/photos/photo-07.jpg" alt="Foto dummy kenangan 7: Petualangan kecil">
+                <span class="photo-view-label">ketuk untuk memperbesar ♡</span>
+              </span>
+            </button>
+            <button class="photo-card tilt-a" type="button" aria-label="Lihat kenangan 8: Selalu bikin tersenyum" aria-expanded="false" data-photo-title="Selalu bikin tersenyum">
+              <span class="photo-front">
+                <span class="back-number">08</span>
+                <span class="card-heart" aria-hidden="true">♡</span>
+                <strong>Selalu bikin tersenyum</strong>
+                <small>Sameann selalu di hatikuu.</small>
+                <span class="photo-hint">ketuk untuk lihat fotonya ↗</span>
+              </span>
+              <span class="photo-back">
+                <img src="assets/photos/photo-08.jpg" alt="Foto dummy kenangan 8: Selalu bikin tersenyum">
+                <span class="photo-view-label">ketuk untuk memperbesar ♡</span>
+              </span>
+            </button>
+          </div>
+          <p class="gallery-note"><span>♡</span> 8 kartu kecil, dan banyak kenangan yang nggak ternilai.</p>
+          <button class="primary-button" data-next>Masih ada kejutan lain <span>↗</span></button>
+        </div>
+      </section>
+
+      <!-- 05: Letter -->
+      <section class="scene" data-scene="4" aria-labelledby="letterTitle" hidden>
+        <div class="scene-inner">
+          <div class="eyebrow">SURAT KECIL DARI HATI</div>
+          <h2 id="letterTitle" class="section-title">Ada beberapa kata, <em>buat kamu.</em></h2>
+          <p class="scene-copy">Ada hal-hal yang rasanya lebih pas disampaikan lewat surat kecil.</p>
+          <div class="letter-envelope" id="letterEnvelope">
+            <div class="letter-paper">
+              <div class="letter-topline">SEPOTONG PESAN UNTUK MyLoveGoodWomanGirl🤍 <span>♡</span></div>
+              <div class="letter-content" id="letterContent"></div>
+              <div class="letter-signature">Dengan sayang,<br><strong>YourLoveGoodManBoy ♡</strong></div>
+            </div>
+            <div class="letter-cover"><span class="cover-stamp">♡</span><span class="cover-to">Untuk: MyLoveGoodWomanGirl🤍</span><span class="cover-script">Surat kecil<br>buat kamu.</span><span class="cover-from">buka dengan hati ya</span></div>
+          </div>
+          <button class="primary-button" id="readLetterButton" type="button">Baca suratnya <span>♡</span></button>
+          <button class="text-button next-hidden" id="letterNext" data-next>Lanjut lagi, yuk <span>↗</span></button>
+        </div>
+      </section>
+
+      <!-- 06: Timeline -->
+      <section class="scene" data-scene="5" aria-labelledby="timelineTitle" hidden>
+        <div class="scene-inner wide-inner">
+          <div class="eyebrow">CERITA KITA, DARI HAL-HAL KECIL</div>
+          <h2 id="timelineTitle" class="section-title">Cerita yang masih <em>terus tumbuh.</em></h2>
+          <p class="scene-copy">Pilih satu bab dan buka kenangan kecil di dalamnya.</p>
+          <div class="timeline-layout">
+            <div class="timeline-list" role="tablist" aria-label="Pilih bab kenangan">
+              <button class="timeline-tab active" type="button" role="tab" aria-selected="true" data-memory="0"><span>01</span><b>Foto Bareng Pertama Kitaa</b><i>✿</i></button>
+              <button class="timeline-tab" type="button" role="tab" aria-selected="false" data-memory="1"><span>02</span><b>Foto Barengg Paparazii🤭</b><i>♡</i></button>
+              <button class="timeline-tab" type="button" role="tab" aria-selected="false" data-memory="2"><span>03</span><b>Bangga Bangett</b><i>✧</i></button>
+              <button class="timeline-tab" type="button" role="tab" aria-selected="false" data-memory="3"><span>04</span><b>Paparazii Versi 2 hehee</b><i>✧</i></button>
+              <button class="timeline-tab" type="button" role="tab" aria-selected="false" data-memory="4"><span>05</span><b>Menemani Take Video nihh</b><i>✧</i></button>
+              <button class="timeline-tab" type="button" role="tab" aria-selected="false" data-memory="5"><span>06</span><b>Impian Kita</b><i>❀</i></button>
+            </div>
+            <article class="memory-card" id="memoryCard" aria-live="polite">
+              <div class="memory-photo"><img id="memoryImage" src="assets/photos/m1.jpg" alt="Ilustrasi kenangan"><span class="memory-sticker">cinta kita ♡</span></div>
+              <div class="memory-copy"><span id="memoryNumber">BAB 01</span><h3 id="memoryHeading">Foto Bareng Pertama</h3><p id="memoryDescription">Pertamaa bangeett kita foto barengg, meskipunn fotonya gini yaaa🤭 tapii akuu tetep sukaaa.</p></div>
+            </article>
+          </div>
+          <button class="primary-button" data-next>Satu kejutan lagi <span>↗</span></button>
+        </div>
+      </section>
+
+      <!-- 07: Reveal -->
+      <section class="scene cinematic-scene" data-scene="6" aria-labelledby="revealTitle" hidden>
+        <div class="cinema-stars" aria-hidden="true"></div>
+        <div class="scene-inner reveal-inner">
+          <div class="eyebrow light-eyebrow">KAMU KIRA SUDAH SELESAI?</div>
+          <div class="reveal-orbit"><span>♡</span><i>✦</i><b>✧</b></div>
+          <h2 id="revealTitle" class="display-title light-title">Eits... masih ada<br><em>satu kejutan lagi.</em></h2>
+          <p class="scene-copy light-copy">Aku simpan satu kejutan terakhir khusus buat momen ini.<br>Sudah siap lihat?</p>
+          <button class="primary-button light-button" data-next>Buka kejutan terakhir <span>✦</span></button>
+        </div>
+      </section>
+
+      <!-- 08: Video -->
+      <section class="scene video-scene" data-scene="7" aria-labelledby="videoTitle" hidden>
+        <div class="scene-inner video-inner">
+          <div class="eyebrow">VIDEO SPESIAL BUAT KAMU</div>
+          <h2 id="videoTitle" class="section-title">Putar videonya, <em>MyLoveGoodWomanGirl🤍.</em></h2>
+          <p class="scene-copy">Beberapa potongan momen yang aku rangkai jadi satu video kecil.</p>
+          <div class="video-frame">
+            <iframe
+            id="birthdayVideoFrame"
+            src="about:blank"
+            data-embed-url="https://drive.google.com/file/d/1vwP2CYQxyjCzbR7a9VwhyykhroUvbwCf/preview"
+            title="Video spesial Cintaa"
+            allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+          <div class="video-placeholder" id="videoPlaceholder">
+            <div class="video-play-icon">▶</div>
+            <strong>Video spesialmu ada di sini</strong>
+            <span>Ganti file <code>birthday-video.mp4</code> di folder assets/video</span>
+          </div>
+        </div>
+        <p class="video-caption">Sekadar pengingat: kamu selalu pantas dirayakan. ♡</p>
+        <button class="primary-button" data-next>Baca pesan terakhirku <span>↗</span></button>
+      </div>
+    </section>
+
+    <!-- 09: Ending -->
+    <section class="scene ending-scene" data-scene="8" aria-labelledby="endingTitle" hidden>
+      <div class="scene-inner ending-inner">
+        <div class="ending-stars" aria-hidden="true">✦　✧　·　♡　·　✧　✦</div>
+        <div class="ending-heart">♡</div>
+        <div class="eyebrow">DAN CERITANYA MASIH BERLANJUT</div>
+        <h2 id="endingTitle" class="display-title">Selamat Ulang Tahun,<br><em>MyLoveGoodWomanGirl🤍.</em></h2>
+        <p class="ending-message">Semoga hari-harimu selalu dipenuhi hal baik, mimpimu makin tinggi, dan hatimu selalu punya alasan untuk bahagia. Tetap jadi MyLoveGoodWomanGirl🤍 yang punya caranya sendiri untuk bersinar, ya.</p>
+        <div class="ending-divider"><span></span> ♡ <span></span></div>
+        <p class="signature ending-signature">dibuat dengan penuh kasih sayang, <strong>YourLoveGoodManBoy</strong></p>
+        <button class="primary-button" id="replayButton" type="button">Ulangi kejutan dari awal <span>↻</span></button>
+        <p class="tiny-note ending-date">17 · 12 · 2026</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="photo-lightbox" id="photoLightbox" role="dialog" aria-modal="true" aria-label="Foto kenangan" hidden>
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Tutup foto">×</button>
+    <div class="lightbox-content">
+      <img id="lightboxImage" src="" alt="Foto kenangan yang diperbesar">
+      <div class="lightbox-caption"><span>SEBUAH KENANGAN ♡</span><strong id="lightboxTitle"></strong></div>
+      <p class="lightbox-hint">ketuk di luar foto atau tekan × untuk menutup</p>
+    </div>
+  </div>
+
+  <footer class="page-footer"><span>DIBUAT DENGAN PENUH CINTA</span><span>♡</span><span>KHUSUS UNTUK MyLoveGoodWomanGirl🤍</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <audio id="bgMusic" src="assets/music/background-music.mp3" loop preload="auto"></audio>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
