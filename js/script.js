@@ -137,18 +137,19 @@
 
   if (openingButton) {
     openingButton.addEventListener('click', () => {
-      requestPageFullscreen();
+     // Coba putar musik terlebih dahulu
+musicStartAttempted = true;
+startBackgroundMusic();
 
-      // Musik langsung dicoba saat amplop diklik.
-      musicStartAttempted = true;
-      startBackgroundMusic();
+// Setelah itu aktifkan fullscreen
+requestPageFullscreen();
 
-      document.getElementById('envelope')?.classList.add('open');
+document.getElementById('envelope')?.classList.add('open');
 
-      burstConfetti(24);
-      openingButton.disabled = true;
+burstConfetti(24);
+openingButton.disabled = true;
 
-      setTimeout(() => showScene(1), 650);
+setTimeout(() => showScene(1), 650);
     });
   }
 
