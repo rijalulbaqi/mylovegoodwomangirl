@@ -686,32 +686,31 @@ I Love uu sayaaanggkuu cintaaaa🤍`;
 
   // Memulai musik utama.
   async function startBackgroundMusic() {
-    if (musicOn) return;
+  if (musicOn) return;
 
-    getAudioContext();
-
-    try {
-      if (!bgMusic) {
-        throw new Error('Elemen audio tidak ditemukan.');
-      }
-
-      // play() dipanggil langsung, tanpa menunggu proses lain.
-      const playPromise = bgMusic.play();
-
-      if (playPromise !== undefined) {
-        await playPromise;
-      }
-
-      stopSynthMusic();
-      setMusicStatus(true, 'MUSIK NYALA');
-
-    } catch (error) {
-      console.warn('Musik utama gagal diputar:', error);
-
-      // Musik ambient original sebagai fallback.
-      startSynthMusic();
+  try {
+    if (!bgMusic) {
+      throw new Error('Elemen audio tidak ditemukan.');
     }
+
+    bgMusic.volume = 0.18;
+
+    const playPromise = bgMusic.play();
+
+    if (playPromise !== undefined) {
+      await playPromise;
+    }
+
+    stopSynthMusic();
+    setMusicStatus(true, 'MUSIK NYALA');
+
+  } catch (error) {
+    console.error('Musik utama gagal diputar:', error);
+    setMusicStatus(false, 'MUSIK GAGAL');
+
+    showToast('Musik belum bisa diputar. Coba tekan tombol musik di bagian atas.');
   }
+}
 
   function stopBackgroundMusic() {
     if (bgMusic) bgMusic.pause();
